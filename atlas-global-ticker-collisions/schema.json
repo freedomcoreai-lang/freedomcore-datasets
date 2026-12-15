@@ -56,12 +56,12 @@
     {
       "name": "profile_http_status",
       "type": "integer",
-      "description": "HTTP status observed on origin during dataset build verification"
+      "description": "HTTP status observed at the public profile during verification"
     },
     {
       "name": "workstation_url",
       "type": "string",
-      "description": "Canonical Atlas Research Workstation URL"
+      "description": "Link to this listing in Atlas Research"
     },
     {
       "name": "sec_cik",

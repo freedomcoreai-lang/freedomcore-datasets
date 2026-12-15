@@ -26,13 +26,13 @@ configs:
     path: atlas-global-ticker-collisions.csv
 ---
 
-# FreedomCore Atlas — Global Cross-Exchange Ticker Collisions (`v1`, 2026-11-20)
+# FreedomCore Atlas — Global Cross-Exchange Ticker Collisions (`v1`, 2026-12-15)
 
-Joining global financial datasets on bare ticker strings silently corrupts entity resolution: the same ticker string (`SOL`, `BBY`, `AEM`, `1810`, `7203`, `ARB`, `LDO`) routinely identifies completely unrelated companies and crypto assets across different exchanges and countries.
+Five instruments use `SOL`. A join on that ticker can mix the prices of [Solana](https://atlas.freedomcore.io/stocks/SOL/) with [Sasol](https://atlas.freedomcore.io/stocks/jse-sol/) or three other listed companies. Use `listing_key` to keep each instrument separate. [Explore shared tickers](https://atlas.freedomcore.io/stocks/world/shared-tickers/) to compare the listings behind a symbol.
 
 This dataset extracts every colliding bare-ticker group from **[FreedomCore Atlas Symbol Coverage v4](https://atlas.freedomcore.io/datasets/atlas-symbol-coverage/)** (`6,735` listings: `5,215` equities across `59` exchanges in `53` countries, `1,500` crypto assets, `20` benchmarks across `69` unique venues).
 
-## Key numbers (2026-11-20)
+## Key numbers (2026-12-15)
 
 | Metric | Count |
 | :-- | --: |
@@ -44,7 +44,9 @@ This dataset extracts every colliding bare-ticker group from **[FreedomCore Atla
 | Max distinct instruments sharing one bare ticker | 5 |
 | Live verified HTTP 200 canonical `profile_url` links | **781 / 781 (100%)** |
 
-Source register SHA-256: `444e64893ca87a9af42d703afe1dc8e942e77d8c984727099f5d4ee0516b6a77` · Collision CSV SHA-256: `fe78c15b85e1679aa9111361a335282d4f5fecf2e484cd7d1ab78f517041baef`.
+Source register SHA-256: `9ab51a4e0345376f4bcc359999b8ff60843a700529cf2150865fd39899bb3c8b` · Collision CSV SHA-256: `fc1c3ba3be1bf3aa8f6a8512763ad1fd3f6f30d04d34525a50d789ddad3f6215`.
+
+This is a dated extract. Use the source register hash above to reproduce it. The [daily register](https://atlas.freedomcore.io/datasets/atlas-symbol-coverage/) can change between extracts. The `workstation_url` field opens the selected listing in Atlas Research.
 
 ## Selected collision examples
 
@@ -62,7 +64,8 @@ import pandas as pd
 
 df = pd.read_csv(
     "https://huggingface.co/datasets/freedomcoreai/atlas-global-ticker-collisions/resolve/main/atlas-global-ticker-collisions.csv",
-    dtype={"sec_cik": str},
+    dtype={"sec_cik": str, "bare_ticker": str, "listing_key": str},
+    keep_default_na=False,
 )
 print(df.groupby("bare_ticker")["listing_key"].nunique().sort_values(ascending=False).head(10))
 ```

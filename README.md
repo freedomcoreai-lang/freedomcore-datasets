@@ -8,7 +8,7 @@ I started publishing this register because joining market data on bare tickers q
 
 [![Platform](https://img.shields.io/badge/Platform-atlas.freedomcore.io-0284c7)](https://atlas.freedomcore.io/)
 [![Data catalog](https://img.shields.io/badge/Data_catalog-%2Fdatasets%2F-0f766e)](https://atlas.freedomcore.io/datasets/)
-[![Directory](https://img.shields.io/badge/Directory-6%2C715_listings-4f46e5)](https://atlas.freedomcore.io/stocks/)
+[![Download register](https://img.shields.io/badge/Download-CSV_v4-4f46e5)](https://atlas.freedomcore.io/datasets/atlas-symbol-coverage/)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-d97706)](https://creativecommons.org/licenses/by/4.0/)
 
 Public, machine-readable reference datasets published by **[FreedomCore Atlas](https://atlas.freedomcore.io/)** for cross-border financial entity resolution, source-dated market developments and platform security verification.
@@ -16,6 +16,10 @@ Public, machine-readable reference datasets published by **[FreedomCore Atlas](h
 > **Current release in this repository:** `atlas-symbol-coverage` **v4** (`atlas.symbol_coverage.v4`), **6,735** listings (5,215 equities, 1,500 crypto assets, plus indices, commodities and FX) across 69 unique venues (59 equity exchanges + 10 crypto & benchmark namespaces), checked `2026-12-15T14:01Z`. It refreshes daily, together with the [Hugging Face](https://huggingface.co/datasets/freedomcoreai/atlas-symbol-coverage) and [Kaggle](https://www.kaggle.com/datasets/atlasfreedomcoreio/atlas-symbol-coverage) mirrors.
 
 ---
+
+## Using the files
+
+[Open the dataset and field guide](https://atlas.freedomcore.io/datasets/atlas-symbol-coverage/) or [check the latest file digests](https://atlas.freedomcore.io/datasets/atlas-authority-manifest.json). Read identifiers as text, including numeric tickers. `profile_url` opens the public profile. `workstation_url` opens that listing directly in Atlas Research.
 
 ## 1. Canonical web entry points
 
@@ -25,7 +29,7 @@ Public, machine-readable reference datasets published by **[FreedomCore Atlas](h
 | Public data catalog | [`/datasets/`](https://atlas.freedomcore.io/datasets/) | `schema.org/DataCatalog` index, CSV/JSON downloads |
 | Symbol Coverage dataset page | [`/datasets/atlas-symbol-coverage/`](https://atlas.freedomcore.io/datasets/atlas-symbol-coverage/) | Canonical page for the files in this repository |
 | Realm directory | [`/stocks/`](https://atlas.freedomcore.io/stocks/) | 6,715 company and crypto listings; equities across 53 countries |
-| Research Centre | [`/workstation/`](https://atlas.freedomcore.io/workstation/) | Interactive research desk with source citations |
+| Research Centre | [`/research/`](https://atlas.freedomcore.io/research/) | Interactive research desk with source citations |
 | Atlas Quakes | [`/quakes/`](https://atlas.freedomcore.io/quakes/) | Source-dated company and protocol developments; dated editions at `/quakes/YYYY-MM-DD/` since 2026-10-29 |
 | Atlas Studio | [`/studio/`](https://atlas.freedomcore.io/studio/) | Audio briefings and recorded market observations |
 | Daily Notes | [`/notes/daily/`](https://atlas.freedomcore.io/notes/daily/) | Receipt-bound public research editions |
@@ -39,8 +43,8 @@ Public, machine-readable reference datasets published by **[FreedomCore Atlas](h
 | Family | Canonical Atlas route | Hugging Face | Kaggle | Status in this repository |
 | :-- | :-- | :-- | :-- | :-- |
 | **Symbol Coverage** (`atlas-symbol-coverage`) | [`/datasets/atlas-symbol-coverage/`](https://atlas.freedomcore.io/datasets/atlas-symbol-coverage/) | [`freedomcoreai/atlas-symbol-coverage`](https://huggingface.co/datasets/freedomcoreai/atlas-symbol-coverage) | [`atlasfreedomcoreio/atlas-symbol-coverage`](https://www.kaggle.com/datasets/atlasfreedomcoreio/atlas-symbol-coverage) | **v4** (6,735 rows, refreshed daily, digests below) |
-| **Atlas Quakes (archive to 17 August 2026)** (`atlas-quakes-archive`) | [`/quakes/`](https://atlas.freedomcore.io/quakes/) | [`freedomcoreai/atlas-quakes-archive`](https://huggingface.co/datasets/freedomcoreai/atlas-quakes-archive) | Not mirrored | **Archive.** Earlier editions, published under the product's former name. This folder holds the 20 July 2026 edition; the Hugging Face archive runs to 17 August 2026. Live editions are on the site: [Atlas Quakes](https://atlas.freedomcore.io/quakes/) |
-| **Global Ticker Collisions** (`atlas-global-ticker-collisions`) | [`/datasets/`](https://atlas.freedomcore.io/datasets/) | [`freedomcoreai/atlas-global-ticker-collisions`](https://huggingface.co/datasets/freedomcoreai/atlas-global-ticker-collisions) | [`atlasfreedomcoreio/atlas-global-ticker-collisions`](https://www.kaggle.com/datasets/atlasfreedomcoreio/atlas-global-ticker-collisions) | **v1** (355 colliding bare-ticker groups / 781 verified listings; 353 equity+crypto groups / 776 listings; 100% HTTP 200 canonical URLs) |
+| **Atlas Quakes** (`atlas-quakes-archive`) | [Daily editions](https://atlas.freedomcore.io/quakes/) | [Quakes archive](https://huggingface.co/datasets/freedomcoreai/atlas-quakes-archive) | No mirror | [48 editions through 15 December 2026](atlas-quakes-archive/) with 4,968 entries. Separate July and August snapshots remain available. |
+| **Global Ticker Collisions** (`atlas-global-ticker-collisions`) | [Shared ticker examples](https://atlas.freedomcore.io/stocks/world/shared-tickers/) | [`freedomcoreai/atlas-global-ticker-collisions`](https://huggingface.co/datasets/freedomcoreai/atlas-global-ticker-collisions) | [`atlasfreedomcoreio/atlas-global-ticker-collisions`](https://www.kaggle.com/datasets/atlasfreedomcoreio/atlas-global-ticker-collisions) | **v1** (355 colliding bare-ticker groups / 781 verified listings; 353 equity+crypto groups / 776 listings; 100% HTTP 200 canonical URLs) |
 | **Security Posture** (`atlas-security-posture`) | [`/datasets/atlas-security-posture/`](https://atlas.freedomcore.io/datasets/atlas-security-posture/) | [`freedomcoreai/atlas-security-posture`](https://huggingface.co/datasets/freedomcoreai/atlas-security-posture) | [`atlasfreedomcoreio/atlas-security-posture`](https://www.kaggle.com/datasets/atlasfreedomcoreio/atlas-security-posture) | **v3.3** (12 controls, re-checked 2026-11-20 against 6,735-row register; CSV, JSON, schema and summary in this folder) |
 
 Mirror revisions are managed per platform and can lag this repository. The canonical Atlas dataset pages state the current revision for each platform.

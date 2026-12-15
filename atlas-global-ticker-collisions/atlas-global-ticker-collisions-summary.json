@@ -1,8 +1,8 @@
 {
   "schema": "atlas.global_ticker_collisions.v1",
-  "snapshot_date": "2026-11-20",
-  "generated_at": "2026-11-20T22:16:54Z",
-  "source_symbol_coverage_csv_sha256": "444e64893ca87a9af42d703afe1dc8e942e77d8c984727099f5d4ee0516b6a77",
+  "snapshot_date": "2026-12-15",
+  "generated_at": "2026-12-15T14:04:56Z",
+  "source_symbol_coverage_csv_sha256": "9ab51a4e0345376f4bcc359999b8ff60843a700529cf2150865fd39899bb3c8b",
   "universe_total_listings": 6735,
   "universe_equity_exchanges": 59,
   "universe_equity_countries": 53,

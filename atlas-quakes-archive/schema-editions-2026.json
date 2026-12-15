@@ -11,7 +11,7 @@
     {
       "name": "edition_url",
       "type": "string",
-      "description": "Canonical live edition URL on atlas.freedomcore.io/quakes/YYYY-MM-DD/"
+      "description": "Public URL of the Atlas edition on the given date"
     },
     {
       "name": "quake_id",
@@ -21,17 +21,17 @@
     {
       "name": "quake_kind",
       "type": "string",
-      "description": "Event category (company, crypto, macro)"
+      "description": "Type of entry on Atlas (company, archive, move or coverage)"
     },
     {
       "name": "source_event_date",
       "type": "string",
-      "description": "Date of the underlying source filing or notice (YYYY-MM-DD)"
+      "description": "Source date or price observation date (YYYY-MM-DD) where supplied. Blank for an undated coverage entry."
     },
     {
       "name": "listing_key",
       "type": "string",
-      "description": "Exchange- or namespace-qualified instrument key (EXCHANGE:TICKER or CRYPTO:SYMBOL)"
+      "description": "Exact key from the Atlas register for the linked profile. Preserve letter case."
     },
     {
       "name": "region_or_venue",
@@ -41,12 +41,12 @@
     {
       "name": "headline",
       "type": "string",
-      "description": "Source-dated development headline"
+      "description": "Heading on the public Atlas entry"
     },
     {
       "name": "summary",
       "type": "string",
-      "description": "Short factual excerpt (<=280 chars) from the public Quakes card"
+      "description": "Public entry summary up to 280 characters"
     },
     {
       "name": "observed_move_pct",
@@ -61,12 +61,12 @@
     {
       "name": "canonical_stock_http_status",
       "type": "integer",
-      "description": "HTTP status verified on origin during dataset build"
+      "description": "HTTP status from the public profile link check"
     },
     {
       "name": "source_url",
       "type": "string",
-      "description": "Primary external source URL cited on the Quakes card"
+      "description": "External citation on a company or archive entry, otherwise blank"
     }
   ]
 }
