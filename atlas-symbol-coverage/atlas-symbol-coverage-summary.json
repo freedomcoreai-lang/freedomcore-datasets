@@ -1,7 +1,7 @@
 {
  "schema": "atlas.symbol_coverage.v4",
- "generated_at": "2026-12-23T21:33:14+00:00",
- "snapshot_date": "2026-12-23",
+ "generated_at": "2026-12-24T21:41:07+00:00",
+ "snapshot_date": "2026-12-24",
  "rows": 6735,
  "asset_class": {
   "equity": 5215,
@@ -12,10 +12,10 @@
  },
  "exchanges": 69,
  "quote_state": {
-  "live": 5024,
+  "live": 5091,
   "receipt_present_unverified": 988,
-  "stale_receipt": 639,
-  "held_calendar_unknown": 77,
+  "stale_receipt": 569,
+  "held_calendar_unknown": 80,
   "source_failure": 6,
   "unmeasured_no_receipt": 1
  },
@@ -28,13 +28,13 @@
   "blocked": 172,
   "not_qualified": 62
  },
- "rows_with_chart_bars": 5727,
- "fresh_checks_at": "2026-12-23T21:30:10.309331+00:00",
+ "rows_with_chart_bars": 5724,
+ "fresh_checks_at": "2026-12-24T21:39:14.130672+00:00",
  "register_generated_at": "2026-12-02T13:17:57.007107+00:00",
  "source_pins": {
   "master_catalog_sha256": "8a0ec7ce7ab01e998eb04f9dae9a2fd998b8b310126def99d2af123a7cd80f9e",
   "realm_register_sha256": "04be21db8ece803d9069dc031b72a949f4234b4d2129e13078872948d148a6fe",
-  "p8_scoreboard_sha256": "467f79276ce655d6dcaef25bba8101bb84dfe8c214e1bb3895728f8726121344",
+  "p8_scoreboard_sha256": "e06df1ef936db8966e016d279ba73d64a6f56869da2d88daa65e0d6a1aa5ebe8",
   "previous_v3_csv_sha256": "ceee6577ee01758b0449187149187926ede6c4186eae83e0971e16a4a455d8ef"
  },
  "carried_columns": "record_* columns are carried unchanged from v3 with their own original record_checked_at dates (2026-10-23..25); they are not re-dated. The 360 rows with no v3 row have no stored record and are labelled record_missing (record_exists False, no record date or digest, zero source counts)."
